@@ -1,0 +1,21 @@
+{
+  "name": "FlowTech Admin",
+  "short_name": "FlowTech",
+  "icons": [
+    {
+      "src": "/public/assets/images/flow/flowicon.png/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/public/assets/images/flow/flowicon.png/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "theme_color": "#181325",
+  "background_color": "#181325",
+  "display": "standalone"
+}
